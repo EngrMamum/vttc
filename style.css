@@ -1,0 +1,41 @@
+.navbar img{ 
+    height: 80px;
+    border-radius: 50%;
+
+}
+ .profile-block img{
+    height: 200px;
+ }
+.carousel-item img{
+    height: 500px;
+ }
+ /* .image{
+height: 200px;
+width: 100%; */
+
+ .text-justify{
+    text-align: justify;
+}
+.ul-block ul li{
+    list-style: none;
+    color: white;
+    background: teal;
+    padding: 20px 20px;
+    margin-bottom: 3px;
+    /* border: 2px solid red; */
+    border-radius: 10px;
+    /* transition: .5s;
+    cursor: pointer;  */
+}
+.ul-block ul li:hover{
+    background: blue
+}
+.navbar .navbar-nav .nav-link{
+    background-color: white;
+    color: black;
+    font-size: 15px;
+    margin: 5px;
+}
+.navbar .navbar-nav .nav-link:hover{
+    background-color: green;
+}
